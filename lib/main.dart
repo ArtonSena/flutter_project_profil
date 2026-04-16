@@ -4,14 +4,13 @@ import 'Page2.dart';
 void main() => runApp(
   MaterialApp(debugShowCheckedModeBanner: false, home: Home()),
 ); // halaman awal ketika program pertama dijalankan
-
 class Home extends StatelessWidget {
   const Home({super.key});
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: Container(
-        width: MediaQuery.of(
+        width: MediaQuery.of( 
           context,
         ).size.width,
         height: MediaQuery.of(
@@ -23,7 +22,6 @@ class Home extends StatelessWidget {
             fit: BoxFit.cover,
           ),
         ),
-
         child: Stack(
           alignment: Alignment.center,
           children: <Widget>[
@@ -48,7 +46,7 @@ class Home extends StatelessWidget {
                         backgroundImage: AssetImage('asset/fotoartn1.jpg'),
                       ),
                       Text(
-                        "Arton Xxna",
+                        "Arton Xena",
                         textAlign: TextAlign.center,
                         style: TextStyle(
                           fontSize: 18,

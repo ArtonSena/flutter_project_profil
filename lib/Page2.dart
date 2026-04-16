@@ -9,10 +9,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: Page2(),
-    );
+    return const MaterialApp(debugShowCheckedModeBanner: false, home: Page2());
   }
 }
 
@@ -28,10 +25,7 @@ class Page2 extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.white,
       appBar: AppBar(
-        title: const Text(
-          "Profil Saya",
-          style: TextStyle(color: Colors.white),
-        ),
+        title: const Text("Profil Saya", style: TextStyle(color: Colors.white)),
         backgroundColor: baseColor,
         elevation: 0,
         leading: IconButton(
@@ -45,7 +39,7 @@ class Page2 extends StatelessWidget {
         child: Column(
           children: [
             const SizedBox(height: 30),
-            
+
             Center(
               child: CircleAvatar(
                 radius: 60.0,
@@ -85,7 +79,7 @@ class Page2 extends StatelessWidget {
                   ),
                   SizedBox(height: 8.0),
                   Text(
-                    "Saya Adalah siswa SMK Wikrama, saya suka belajar hal baru terutama tentang pemrograman, sekarang saya lagi mencoba belajar tentang flutter.",
+                    "Saya Adalah siswa SMK Wikrama, saya suka belajar hal baru terutama tentang pemrograman, sekarang saya lagi mencoba belajar tentang flutter, di flutter ini saya masih mendalaminya lagi agar lebih mengerti.",
                     style: TextStyle(color: Colors.white),
                   ),
                 ],
@@ -114,15 +108,7 @@ class Page2 extends StatelessWidget {
                   ),
                   SizedBox(height: 8.0),
                   Text(
-                    "2023 - Mulai belajar it/pemograman",
-                    style: TextStyle(color: darkText),
-                  ),
-                  Text(
-                    "2024 - Mulai membuat-buat project",
-                    style: TextStyle(color: darkText),
-                  ),
-                  Text(
-                    "2025 - Masuk ke bagian flutter ",
+                    "Perjalanan ini dimulai pada tahun 2023 saat mulai belajar dunia IT dan pemrograman dari dasar, lalu berkembang di tahun 2024 dengan mulai membuat berbagai project sebagai bentuk latihan dan eksplorasi kemampuan, hingga akhirnya pada tahun 2025 mulai fokus mendalami Flutter sebagai langkah untuk membangun aplikasi yang lebih kompleks dan siap digunakan di dunia nyata.",
                     style: TextStyle(color: darkText),
                   ),
                 ],
@@ -141,26 +127,77 @@ class Page2 extends StatelessWidget {
               child: const Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
-                    "Skill",
-                    style: TextStyle(
-                      fontSize: 24,
-                      fontWeight: FontWeight.bold,
-                      color: Colors.white,
+                  Center(
+                    child: Text(
+                      "Skill",
+                      style: TextStyle(
+                        fontSize: 24,
+                        fontWeight: FontWeight.bold,
+                        color: Colors.white,
+                      ),
                     ),
                   ),
                   SizedBox(height: 15.0),
-                  Text(
-                    "HTML",
-                    style: TextStyle(fontSize: 18, color: Colors.white),
-                  ),
-                  Text(
-                    "CSS",
-                    style: TextStyle(fontSize: 18, color: Colors.white),
-                  ),
-                  Text(
-                    "Javascript",
-                    style: TextStyle(fontSize: 18, color: Colors.white),
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              "HTML",
+                              style: TextStyle(
+                                fontSize: 18,
+                                color: Colors.white,
+                              ),
+                            ),
+                            Text(
+                              "CSS",
+                              style: TextStyle(
+                                fontSize: 18,
+                                color: Colors.white,
+                              ),
+                            ),
+                            Text(
+                              "Javascript",
+                              style: TextStyle(
+                                fontSize: 18,
+                                color: Colors.white,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.end,
+                          children: [
+                            Text(
+                              "UI/UX",
+                              style: TextStyle(
+                                fontSize: 18,
+                                color: Colors.white,
+                              ),
+                            ),
+                            Text(
+                              "Laravel",
+                              style: TextStyle(
+                                fontSize: 18,
+                                color: Colors.white,
+                              ),
+                            ),
+                            Text(
+                              "React JS",
+                              style: TextStyle(
+                                fontSize: 18,
+                                color: Colors.white,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
                   ),
                 ],
               ),
